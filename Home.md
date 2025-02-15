@@ -1,6 +1,6 @@
 Welcome to the Warlords wiki!
 
-This wiki started as a wiki specific to Warlords Redux: Miller edition and has been expanded to cover topics across multiple Warlords missions.
+This wiki started as a wiki specific to Warlords Redux: Miller edition and has been expanded to cover topics across multiple Warlords missions. Goal is to make this wiki mission agnostic and organized better for specific mission types(arma 3 default vs steam vs github, etc).
 
 ## Warlords projects Hosted on Github and Steam
 
